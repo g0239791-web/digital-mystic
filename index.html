@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIGITAL MYSTIC — Школа знаний</title>
+<meta name="description" content="DIGITAL MYSTIC — онлайн-курсы Таро, нумерологии и астрологии.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #100e19;
+  color: #f5f0ff;
+  line-height: 1.6;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #30283e;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #d7b5ff;
+}
+
+nav a {
+  color: #eee;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px 100px;
+  background: radial-gradient(circle, #38234e, #100e19 70%);
+}
+
+.hero small {
+  color: #d7b5ff;
+  letter-spacing: 4px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  margin: 25px 0;
+  line-height: 1.15;
+}
+
+.hero p {
+  color: #c5bdce;
+  max-width: 600px;
+  margin: 0 auto 35px;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: #b78be5;
+  color: #170f20;
+  padding: 15px 32px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #aaa0b7;
+  margin-bottom: 45px;
+}
+
+.courses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.course {
+  background: #1d1928;
+  border: 1px solid #40334f;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.course .symbol {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.course h3 {
+  color: #d7b5ff;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.course p {
+  color: #bcb3c7;
+  margin-bottom: 22px;
+}
+
+.status {
+  color: #d7b5ff;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.about {
+  background: #191523;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 20px auto;
+  color: #c5bdce;
+  font-size: 17px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  color: #82788e;
+  border-top: 1px solid #30283e;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+
+  .hero {
+    padding: 80px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DIGITAL MYSTIC</div>
+  <nav>
+    <a href="#courses">Курсы</a>
+    <a href="#about">О проекте</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <small>ТВОЯ ТЕРРИТОРИЯ ЗНАНИЙ</small>
+  <h1>Открой свой<br>код знаний</h1>
+  <p>
+    Изучай символы, числа и законы астрологии.
+    Получай новые знания и открывай новые способы
+    понимать себя и окружающий мир.
+  </p>
+  <a href="#courses" class="btn">Выбрать курс</a>
+</section>
+
+<section id="courses">
+  <h2 class="section-title">Наши курсы</h2>
+  <p class="subtitle">
+    Практические знания в мире эзотерики
+  </p>
+
+  <div class="courses">
+
+    <div class="course">
+      <div class="symbol">🌙</div>
+      <h3>TAROT CODE</h3>
+      <p>
+        Научись читать карты Таро, понимать значения
+        арканов и раскрывать тайны карточных сочетаний.
+      </p>
+      <span class="status">ПЕРВЫЙ КУРС • ГОТОВИТСЯ К ЗАПУСКУ</span>
+    </div>
+
+    <div class="course">
+      <div class="symbol">🔢</div>
+      <h3>NUMERO</h3>
+      <p>
+        Изучи язык чисел, нумерологию даты рождения
+        и способы интерпретации числовых комбинаций.
+      </p>
+      <span class="status">СКОРО</span>
+    </div>
+
+    <div class="course">
+      <div class="symbol">✨</div>
+      <h3>ASTRO</h3>
+      <p>
+        Познакомься с астрологией, знаками зодиака,
+        планетами и основами натальной карты.
+      </p>
+      <span class="status">СКОРО</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">О DIGITAL MYSTIC</h2>
+  <p>
+    DIGITAL MYSTIC — пространство цифрового обучения
+    для тех, кто интересуется Таро, нумерологией
+    и астрологией.
+  </p>
+  <p>
+    Наша цель — сделать сложные знания понятными,
+    доступными и интересными.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 DIGITAL MYSTIC. Все права защищены.
+</footer>
+
+</body>
+</html>
